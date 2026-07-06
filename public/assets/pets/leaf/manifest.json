@@ -1,0 +1,33 @@
+{
+  "id": "leaf_lizard",
+  "displayName": "Leaf",
+  "version": "1.0",
+  "species": "Green Lizard",
+  "author": "Vaibhav",
+  "mainAnimation": "assets/pets/leaf/leaf.riv",
+  "defaultScale": 1.0,
+  "collisionRadius": 70,
+  "eyeTracking": true,
+  "supportsTail": true,
+  "supportsExpressions": true,
+  "animations": {
+    "idle": "Idle",
+    "walk": "Walk",
+    "run": "Run",
+    "sleep": "Sleep",
+    "drag": "Dragged",
+    "blink": "Blink"
+  },
+  "parameters": {
+    "lookX": "look_x",
+    "lookY": "look_y",
+    "happy": "happiness",
+    "sleep": "is_sleeping",
+    "walk": "is_walking",
+    "drag": "is_dragged"
+  },
+  "sounds": {
+    "click": "assets/pets/leaf/sounds/click.wav",
+    "sleep": "assets/pets/leaf/sounds/sleep.wav"
+  }
+}

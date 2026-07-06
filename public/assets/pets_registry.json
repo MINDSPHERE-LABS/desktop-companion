@@ -1,0 +1,9 @@
+{
+  "activePetId": "leaf_lizard",
+  "pets": [
+    {
+      "id": "leaf_lizard",
+      "manifestPath": "assets/pets/leaf/manifest.json"
+    }
+  ]
+}

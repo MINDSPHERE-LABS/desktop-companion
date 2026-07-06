@@ -1,0 +1,23 @@
+{
+  "currentPetId": "default_pet",
+  "currentSkinId": "default_skin",
+  "theme": "default",
+  "pets": [
+    {
+      "id": "default_pet",
+      "name": "Companion Pet",
+      "defaultSkinId": "default_skin",
+      "skins": [
+        {
+          "id": "default_skin",
+          "name": "Default",
+          "rivPath": "assets/pet/pet.riv"
+        }
+      ],
+      "sounds": {
+        "click": "assets/sounds/click.wav",
+        "sleep": "assets/sounds/sleep.wav"
+      }
+    }
+  ]
+}
